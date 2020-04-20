@@ -1,7 +1,7 @@
 ## Members
 🔙BackEnd: [Henry](https://github.com/wooody92)
 <br>
-FrontEnd: [Taek](https://github.com/seungdeng17)
+🎉 FrontEnd: [Taek](https://github.com/seungdeng17)
 <br>
 🙆🏻‍♀️iOS: Lena [Lena](https://github.com/dev-Lena)
 
