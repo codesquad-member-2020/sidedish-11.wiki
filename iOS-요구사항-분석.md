@@ -101,4 +101,4 @@
 * [ ] 상품설명 아래부분에는 제품 상세 설명을 위한 이미지들을 세로로 이어서 붙인다
 * [ ] [주문하기] 버튼을 누르면 주문을 서버에 요청하며, 주문이 완료되었다는 응답을 받으면 이전 화면으로 돌아간다
 
-![](https://s3.ap-northeast-2.amazonaws.com/lucas-image.codesquad.kr/158155876987058293206-84d20680-7dff-11e9-8b41-1bf2dd55201b.gif)
+![img](https://s3.ap-northeast-2.amazonaws.com/lucas-image.codesquad.kr/158155876987058293206-84d20680-7dff-11e9-8b41-1bf2dd55201b.gif)
